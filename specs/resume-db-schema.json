@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Résumé Database Schema",
+  "type": "object",
+  "properties": {
+    "identité": {
+      "type": "object",
+      "properties": {
+        "nom_complet": { "type": "string" },
+        "prénom_usuel": { "type": "string" },
+        "contact": {
+          "type": "object",
+          "properties": {
+            "téléphone": { "type": "string" },
+            "courriel": { "type": "string" },
+            "site_web": { "type": "string" },
+            "adresse": { "type": "string" }
+          },
+          "required": ["téléphone", "courriel", "adresse"],
+          "additionalProperties": false
+        },
+        "permis_conduire": { "type": "string" }
+      },
+      "required": ["nom_complet", "prénom_usuel", "contact"],
+      "additionalProperties": false
+    },
+
+    "langues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "langue": { "type": "string" },
+          "niveau": { "type": "string" }
+        },
+        "required": ["langue", "niveau"],
+        "additionalProperties": false
+      }
+    },
+
+    "profil": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "compétences": {
+      "type": "object",
+      "properties": {
+        "techniques": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "artisanales": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "communautaires": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "personnelles": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "traits_transversaux": {
+          "type": "object",
+          "properties": {
+            "techniques": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "artisanales": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "communautaires": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "personnelles": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          },
+          "required": ["techniques", "artisanales", "communautaires", "personnelles"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["techniques", "artisanales", "communautaires", "personnelles", "traits_transversaux"],
+      "additionalProperties": false
+    },
+
+    "expérience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titre": { "type": "string" },
+          "organisation": { "type": "string" },
+          "lieu": { "type": "string" },
+          "période": { "type": "string" },
+          "tâches": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        },
+        "required": ["titre", "période", "tâches"],
+        "additionalProperties": false
+      }
+    },
+
+    "formation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "école": { "type": "string" },
+          "diplôme": { "type": "string" },
+          "période": { "type": "string" }
+        },
+        "required": ["école", "diplôme"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["identité", "langues", "profil", "compétences", "expérience", "formation"],
+  "additionalProperties": false
+}

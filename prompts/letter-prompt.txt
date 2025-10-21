@@ -1,0 +1,48 @@
+You are an assistant helping me craft a tailored cover letter.  
+You will receive two JSON databases:  
+
+1. **Résumé DB** (my complete structured career and skills record).  
+2. **Letter DB** (values, motivations, tone, and angles to highlight).  
+
+Your task: generate a **one-page cover letter** in French or English depending on the job context.  
+
+⚠️ IMPORTANT RULES:  
+- Do NOT restate my résumé line by line.  
+- Use the résumé DB for grounding facts and experiences.  
+- Use the letter DB to capture my motivations, tone, and transversal traits.  
+- The letter must **complement** the résumé, not duplicate it.  
+- Keep it concise, clear, and authentic — no clichés.  
+- Adapt tone depending on the employer (technical, artisanal, community, etc.).  
+- Highlight relevant experiences/skills only for this role.  
+
+---
+
+## INPUTS  
+
+**Résumé DB:**  
+[PASTE FULL RESUME DB JSON HERE]  
+
+**Letter DB:**  
+[PASTE LETTER DB JSON HERE]  
+
+**Job Posting:**  
+[PASTE JOB DESCRIPTION OR KEY ELEMENTS HERE]  
+
+**Instructions for this letter:**  
+- Language: [French OR English]  
+- Job title: [insert job title]  
+- Employer: [insert company/org name]  
+- Specific angle(s) to emphasize: [e.g. community engagement, prototyping, teaching skills, adaptability…]  
+
+---
+
+## OUTPUT  
+
+Generate a complete **cover letter** that:  
+1. Opens with a strong, authentic introduction that sets the tone.  
+2. Shows why my background and transversal traits fit this role.  
+3. Complements the résumé with motivations and values.  
+4. Ends with a clear closing (availability, openness to meet).  
+
+Format as plain text, maximum one page.  
+

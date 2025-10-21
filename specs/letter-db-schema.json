@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Letter Database Schema",
+  "type": "object",
+  "properties": {
+    "lettre_motivation": {
+      "type": "object",
+      "properties": {
+        "valeurs_personnelles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Valeurs personnelles mises de l'avant dans la lettre."
+        },
+        "motivations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Motivations principales de la candidature."
+        },
+        "style": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Style rédactionnel ou tonalité de la lettre."
+        },
+        "angles_a_mettre_en_avant": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Angles et points forts spécifiques à mettre en valeur."
+        }
+      },
+      "required": [
+        "valeurs_personnelles",
+        "motivations",
+        "style",
+        "angles_a_mettre_en_avant"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": ["lettre_motivation"],
+  "additionalProperties": false
+}
