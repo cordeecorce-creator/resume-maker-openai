@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+data/*.json
+output/*
+.env
+ingest/*
+!ingest/sample-1.txt
+!ingest/sample-2.md
+backup
