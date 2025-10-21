@@ -3,6 +3,8 @@
 A small pipeline to generate tailored résumés and cover letters using OpenAI models.  
 It ingests existing CVs, extracts structured data into JSON databases, and generates professional outputs in text, Markdown, or PDF formats.
 
+⚠️ NO PRIVACY CONCERNS IMPLEMENTED, SCRIPT WILL SEND ALL INGESTED DATA TO OPENAI ⚠️
+
 **N.B.: The code right now is a mixed billingual codebase but the outputs are in french, prompt modifications in the code will correct this for you.**
 
 ---
